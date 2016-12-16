@@ -1,0 +1,2 @@
+Welcome to the helloworld wiki!
+https://github.com/frelar22/helloworld/wiki/_new#https://github.com/frelar22/helloworld/wiki/_new#https://github.com/frelar22/helloworld/wiki/_new#https://github.com/frelar22/helloworld/wiki/_new#
